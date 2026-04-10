@@ -1,0 +1,11 @@
+<template>
+    <template lwc:if={productsFound}>
+        <template for:each={productList} for:item="product">
+            <p key={product.id}>
+                {product.name} - {product.rating}
+            </p>
+
+        </template>
+    </template>
+    <c-child-component></c-child-component>
+</template>
